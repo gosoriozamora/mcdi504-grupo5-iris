@@ -1,0 +1,4 @@
+Species,n,largo_medio,ancho_medio,mediana_ancho,de_ancho,minimo_ancho,maximo_ancho
+setosa,50,5.006000,3.428000,3.400000,0.379064,2.300000,4.400000
+versicolor,50,5.936000,2.770000,2.800000,0.313798,2.000000,3.400000
+virginica,50,6.588000,2.974000,3.000000,0.322497,2.200000,3.800000
